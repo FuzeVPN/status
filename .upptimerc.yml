@@ -100,6 +100,27 @@ sites:
     location: MD
     expectedStatusCodes:
       - 204
+  - name: "VPN - Beauharnois 02 (CA)"
+    url: https://beauharnois-02.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/ca.svg
+    type: globalping
+    location: CA
+    expectedStatusCodes:
+      - 204
+  - name: "VPN - Roubaix 01 (FR)"
+    url: https://roubaix-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/fr.svg
+    type: globalping
+    location: FR
+    expectedStatusCodes:
+      - 204
+  - name: "VPN - Amsterdam 02 (NL)"
+    url: https://amsterdam-02.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/nl.svg
+    type: globalping
+    location: NL
+    expectedStatusCodes:
+      - 204
   # nodes:end
 
 status-website:
