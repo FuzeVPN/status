@@ -121,6 +121,20 @@ sites:
     location: NL
     expectedStatusCodes:
       - 204
+  - name: "VPN - Uusimaa 01 (FI)"
+    url: https://uusimaa-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/fi.svg
+    type: globalping
+    location: FI
+    expectedStatusCodes:
+      - 204
+  - name: "VPN - Moscou 01 (RU)"
+    url: https://moscou-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/ru.svg
+    type: globalping
+    location: RU
+    expectedStatusCodes:
+      - 204
   # nodes:end
 
 status-website:
