@@ -37,6 +37,13 @@ sites:
     location: Sao Paulo
     expectedStatusCodes:
       - 204
+  - name: "VPN - Frankfurt 01 (DE)"
+    url: https://frankfurt-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/de.svg
+    type: globalping
+    location: Frankfurt
+    expectedStatusCodes:
+      - 204
   - name: "VPN - Frankfurt 02 (DE)"
     url: https://frankfurt-02.fuzevpn.com/ping
     icon: https://status.fuzevpn.com/flags/de.svg
