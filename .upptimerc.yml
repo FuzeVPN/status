@@ -135,6 +135,20 @@ sites:
     location: RU
     expectedStatusCodes:
       - 204
+  - name: "VPN - Lombardia 01 (IT)"
+    url: https://lombardia-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/it.svg
+    type: globalping
+    location: IT
+    expectedStatusCodes:
+      - 204
+  - name: "VPN - New York 01 (US)"
+    url: https://new-york-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/us.svg
+    type: globalping
+    location: US
+    expectedStatusCodes:
+      - 204
   # nodes:end
 
 status-website:
