@@ -190,19 +190,19 @@
     "url": "https://singapore-01.fuzevpn.com/ping",
     "icon": "https://status.fuzevpn.com/flags/sg.svg",
     "slug": "vpn-singapore-01-sg",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 63,
-    "timeDay": 94,
-    "timeWeek": 60,
-    "timeMonth": 63,
-    "timeYear": 63,
+    "status": "up",
+    "uptime": "99.96%",
+    "uptimeDay": "98.99%",
+    "uptimeWeek": "99.86%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "99.96%",
+    "time": 69,
+    "timeDay": 242,
+    "timeWeek": 81,
+    "timeMonth": 69,
+    "timeYear": 69,
     "dailyMinutesDown": {
-      "2026-12-10": 2
+      "2026-12-10": 15
     }
   },
   {
