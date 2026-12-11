@@ -244,19 +244,19 @@
     "url": "https://beauharnois-02.fuzevpn.com/ping",
     "icon": "https://status.fuzevpn.com/flags/ca.svg",
     "slug": "vpn-beauharnois-02-ca",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "status": "up",
+    "uptime": "99.97%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.97%",
     "time": 108,
-    "timeDay": 100,
+    "timeDay": 101,
     "timeWeek": 120,
     "timeMonth": 108,
     "timeYear": 108,
     "dailyMinutesDown": {
-      "2026-12-11": 1
+      "2026-12-11": 5
     }
   },
   {
