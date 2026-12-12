@@ -41,19 +41,17 @@
     "icon": "https://status.fuzevpn.com/favicon.svg",
     "slug": "sign-in-and-new-connections-api",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.69%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 190,
     "timeDay": 228,
     "timeWeek": 215,
     "timeMonth": 190,
     "timeYear": 190,
-    "dailyMinutesDown": {
-      "2026-12-12": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "VPN - Sao Paulo 01 (BR)",
@@ -228,10 +226,10 @@
     "url": "https://chisinau-01.fuzevpn.com/ping",
     "icon": "https://status.fuzevpn.com/flags/md.svg",
     "slug": "vpn-chisinau-01-md",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 82,
@@ -239,7 +237,9 @@
     "timeWeek": 102,
     "timeMonth": 82,
     "timeYear": 82,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 1
+    }
   },
   {
     "name": "VPN - Beauharnois 02 (CA)",
