@@ -299,19 +299,19 @@
     "url": "https://uusimaa-01.fuzevpn.com/ping",
     "icon": "https://status.fuzevpn.com/flags/fi.svg",
     "slug": "vpn-uusimaa-01-fi",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "status": "up",
+    "uptime": "99.97%",
+    "uptimeDay": "99.72%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.97%",
     "time": 55,
     "timeDay": 48,
     "timeWeek": 48,
     "timeMonth": 55,
     "timeYear": 55,
     "dailyMinutesDown": {
-      "2026-12-16": 2
+      "2026-12-16": 4
     }
   },
   {
