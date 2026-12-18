@@ -58,14 +58,14 @@
     "url": "https://sao-paulo-01.fuzevpn.com/ping",
     "icon": "https://status.fuzevpn.com/flags/br.svg",
     "slug": "vpn-sao-paulo-01-br",
-    "status": "down",
-    "uptime": "99.39%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "98.46%",
-    "uptimeMonth": "99.33%",
-    "uptimeYear": "99.39%",
+    "status": "up",
+    "uptime": "99.38%",
+    "uptimeDay": "99.78%",
+    "uptimeWeek": "98.44%",
+    "uptimeMonth": "99.32%",
+    "uptimeYear": "99.38%",
     "time": 287,
-    "timeDay": 202,
+    "timeDay": 199,
     "timeWeek": 198,
     "timeMonth": 296,
     "timeYear": 287,
@@ -73,7 +73,7 @@
       "2026-11-21": 24,
       "2026-11-24": 115,
       "2026-12-15": 154,
-      "2026-12-18": 1
+      "2026-12-18": 3
     }
   },
   {
