@@ -149,6 +149,13 @@ sites:
     location: US
     expectedStatusCodes:
       - 204
+  - name: "VPN - Madrid 01 (ES)"
+    url: https://madrid-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/es.svg
+    type: globalping
+    location: ES
+    expectedStatusCodes:
+      - 204
   # nodes:end
 
 status-website:
