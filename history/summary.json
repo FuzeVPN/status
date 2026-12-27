@@ -397,19 +397,19 @@
     "url": "https://santiago-01.fuzevpn.com/ping",
     "icon": "https://status.fuzevpn.com/flags/cl.svg",
     "slug": "vpn-santiago-01-cl",
-    "status": "down",
-    "uptime": "97.19%",
-    "uptimeDay": "97.19%",
-    "uptimeWeek": "97.19%",
-    "uptimeMonth": "97.19%",
-    "uptimeYear": "97.19%",
-    "time": 280,
-    "timeDay": 280,
-    "timeWeek": 280,
-    "timeMonth": 280,
-    "timeYear": 280,
+    "status": "up",
+    "uptime": "95.36%",
+    "uptimeDay": "95.36%",
+    "uptimeWeek": "95.36%",
+    "uptimeMonth": "95.36%",
+    "uptimeYear": "95.36%",
+    "time": 227,
+    "timeDay": 227,
+    "timeWeek": 227,
+    "timeMonth": 227,
+    "timeYear": 227,
     "dailyMinutesDown": {
-      "2026-12-27": 2
+      "2026-12-27": 4
     }
   },
   {
