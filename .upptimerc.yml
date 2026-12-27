@@ -156,6 +156,27 @@ sites:
     location: ES
     expectedStatusCodes:
       - 204
+  - name: "VPN - Santiago 01 (CL)"
+    url: https://santiago-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/cl.svg
+    type: globalping
+    location: CL
+    expectedStatusCodes:
+      - 204
+  - name: "VPN - Buffalo 01 (US)"
+    url: https://buffalo-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/us.svg
+    type: globalping
+    location: US
+    expectedStatusCodes:
+      - 204
+  - name: "VPN - Los Angeles 01 (US)"
+    url: https://los-angeles-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/us.svg
+    type: globalping
+    location: US
+    expectedStatusCodes:
+      - 204
   # nodes:end
 
 status-website:
