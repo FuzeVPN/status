@@ -359,20 +359,20 @@
     "url": "https://new-york-01.fuzevpn.com/ping",
     "icon": "https://status.fuzevpn.com/flags/us.svg",
     "slug": "vpn-new-york-01-us",
-    "status": "down",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "99.80%",
-    "uptimeWeek": "99.97%",
+    "uptimeDay": "99.72%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "99.90%",
     "uptimeYear": "99.90%",
     "time": 172,
-    "timeDay": 129,
+    "timeDay": 128,
     "timeWeek": 206,
     "timeMonth": 172,
     "timeYear": 172,
     "dailyMinutesDown": {
       "2026-12-09": 30,
-      "2026-12-29": 3
+      "2026-12-29": 4
     }
   },
   {
