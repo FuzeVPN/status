@@ -177,6 +177,20 @@ sites:
     location: US
     expectedStatusCodes:
       - 204
+  - name: "VPN - Budapest 01 (HU)"
+    url: https://budapest-01.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/hu.svg
+    type: globalping
+    location: HU
+    expectedStatusCodes:
+      - 204
+  - name: "VPN - Johannesburg 02 (ZA)"
+    url: https://johannesburg-02.fuzevpn.com/ping
+    icon: https://status.fuzevpn.com/flags/za.svg
+    type: globalping
+    location: ZA
+    expectedStatusCodes:
+      - 204
   # nodes:end
 
 status-website:
