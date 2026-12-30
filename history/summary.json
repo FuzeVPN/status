@@ -41,19 +41,17 @@
     "icon": "https://status.fuzevpn.com/favicon.svg",
     "slug": "sign-in-and-new-connections-api",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 161,
     "timeDay": 116,
     "timeWeek": 104,
     "timeMonth": 149,
     "timeYear": 161,
-    "dailyMinutesDown": {
-      "2026-12-30": 5
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "VPN - Sao Paulo 01 (BR)",
@@ -361,12 +359,12 @@
     "url": "https://new-york-01.fuzevpn.com/ping",
     "icon": "https://status.fuzevpn.com/flags/us.svg",
     "slug": "vpn-new-york-01-us",
-    "status": "up",
-    "uptime": "99.90%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.90%",
+    "status": "down",
+    "uptime": "99.89%",
+    "uptimeDay": "99.47%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "99.89%",
     "time": 172,
     "timeDay": 159,
     "timeWeek": 205,
@@ -374,7 +372,7 @@
     "timeYear": 172,
     "dailyMinutesDown": {
       "2026-12-09": 30,
-      "2026-12-30": 5
+      "2026-12-30": 8
     }
   },
   {
