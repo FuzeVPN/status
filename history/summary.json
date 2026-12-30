@@ -40,19 +40,19 @@
     "url": "https://api.fuzevpn.com/healthz",
     "icon": "https://status.fuzevpn.com/favicon.svg",
     "slug": "sign-in-and-new-connections-api",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
     "time": 161,
-    "timeDay": 117,
+    "timeDay": 116,
     "timeWeek": 104,
-    "timeMonth": 150,
+    "timeMonth": 149,
     "timeYear": 161,
     "dailyMinutesDown": {
-      "2026-12-30": 1
+      "2026-12-30": 5
     }
   },
   {
